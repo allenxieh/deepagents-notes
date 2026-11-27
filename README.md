@@ -20,3 +20,4 @@ Datawhale《Deep Agents 实战》的个人学习笔记。
 |---|---|---|
 | 第 1–2 章 | 认识 Deep Agents 与快速上手 | [笔记](ch01-02-learning-notes.md) |
 | 第 3 章 | 虚拟文件系统 | [笔记](ch03-learning-notes.md) |
+| 第 4 章 | 任务规划与分解 | [笔记](ch04-learning-notes.md) |
