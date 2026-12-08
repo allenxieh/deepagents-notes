@@ -8,7 +8,7 @@ Datawhale《Deep Agents 实战》的个人学习笔记。
 ## 说明
 
 - 这是个人学习笔记，不能替代原课程。笔记用我自己的话概括课程要点，难免有理解偏差，一切以原课程为准。
-- 笔记里的实验是我自己跑的，环境是 deepagents 0.7.8、langchain 1.4.3，模型是 DeepSeek（deepseek-flash，走 OpenAI 兼容接口）。模型、版本和运行时间不同，结果可能不同。
+- 笔记里的实验是我自己跑的，模型是 DeepSeek（deepseek-flash，走 OpenAI 兼容接口），库的版本见各章开头。模型、版本和运行时间不同，结果可能不同。
 
 ## 版权与许可
 
@@ -22,3 +22,4 @@ Datawhale《Deep Agents 实战》的个人学习笔记。
 | 第 3 章 | 虚拟文件系统 | [笔记](ch03-learning-notes.md) |
 | 第 4 章 | 任务规划与分解 | [笔记](ch04-learning-notes.md) |
 | 第 5 章 | 子 Agent | [笔记](ch05-learning-notes.md) |
+| 第 6 章 | 异步子 Agent | [笔记](ch06-learning-notes.md) |
